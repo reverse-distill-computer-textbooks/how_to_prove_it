@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 180" role="img" aria-labelledby="t d">
+<title id="t">Reachability fixture</title><desc id="d">Zero points to one; one and two point to each other; three has no incident edges.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#31547b"/></marker></defs>
+<rect x="1" y="1" width="538" height="178" rx="14" fill="#eff6ff" stroke="#355b84"/>
+<g stroke="#31547b" stroke-width="2" fill="none" marker-end="url(#arrow)">
+<path d="M109 83H184"/><path d="M227 71C244 47 283 47 298 72"/><path d="M298 97C281 121 244 121 227 97"/>
+</g><g fill="#fff" stroke="#31547b">
+<circle cx="87" cy="84" r="21"/><circle cx="206" cy="84" r="21"/><circle cx="318" cy="84" r="21"/><circle cx="453" cy="84" r="21"/>
+</g><g fill="#132941" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
+<text y="91"><tspan x="87">0</tspan><tspan x="206">1</tspan><tspan x="318">2</tspan><tspan x="453">3</tspan></text>
+<text x="270" y="151" font-size="18">Include the zero-edge walk at each vertex.</text>
+</g></svg>

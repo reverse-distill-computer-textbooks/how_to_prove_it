@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Start here",
+    "file": "chapters/start.md",
+    "part": "Guide"
+  },
+  {
+    "title": "01 · Sentential Logic",
+    "file": "chapters/01.md",
+    "part": "Logic and proof"
+  },
+  {
+    "title": "02 · Quantificational Logic",
+    "file": "chapters/02.md",
+    "part": "Logic and proof"
+  },
+  {
+    "title": "03 · Proofs",
+    "file": "chapters/03.md",
+    "part": "Logic and proof"
+  },
+  {
+    "title": "04 · Relations",
+    "file": "chapters/04.md",
+    "part": "Mathematical structures"
+  },
+  {
+    "title": "05 · Functions",
+    "file": "chapters/05.md",
+    "part": "Mathematical structures"
+  },
+  {
+    "title": "06 · Mathematical Induction",
+    "file": "chapters/06.md",
+    "part": "Mathematical structures"
+  },
+  {
+    "title": "07 · Number Theory",
+    "file": "chapters/07.md",
+    "part": "Applications"
+  },
+  {
+    "title": "08 · Infinite Sets",
+    "file": "chapters/08.md",
+    "part": "Applications"
+  },
+  {
+    "title": "Choose a proof technique",
+    "file": "chapters/techniques.md",
+    "part": "Review"
+  }
+]
