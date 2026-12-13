@@ -1,6 +1,6 @@
 # Start here
 
-Use these notes alongside [Velleman’s third edition](https://assets.cambridge.org/97811084/24189/frontmatter/9781108424189_frontmatter.pdf). The original book is the source for its exercise statements and selected solutions. This companion has different proof examples and exam checks.
+These notes teach [Velleman’s third edition](https://assets.cambridge.org/97811084/24189/frontmatter/9781108424189_frontmatter.pdf) on their own: each chapter gives the definitions, proof strategies, fully written model proofs, exam traps and practice problems with complete solutions. The original book remains the source for its own exercise statements and selected solutions. This companion has different proof examples and exam checks.
 
 ## From solving problems to writing proofs
 
